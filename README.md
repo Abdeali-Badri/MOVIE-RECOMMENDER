@@ -8,6 +8,7 @@ A content-based movie recommendation system that suggests similar movies based o
 ![Cosine Similarity](https://img.shields.io/badge/Cosine-Similarity-E74C3C?style=for-the-badge)
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Processing-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-Numerical-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![NLTK](https://img.shields.io/badge/NLTK-NLP-9B59B6?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
 # Overview :-
@@ -34,7 +35,7 @@ cd MOVIE-RECOMMENDER
 
 # Install dependencies :-
 ```bash
-pip install pandas scikit-learn numpy
+pip install pandas scikit-learn numpy nltk
 ```
 
 # Run the recommender :-

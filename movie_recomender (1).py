@@ -91,8 +91,6 @@ df['tags'][0]
 
 df['tags']=df['tags'].apply(lambda x:x.lower())
 
-!pip install nltk
-
 import nltk
 
 from nltk.stem.porter import PorterStemmer
